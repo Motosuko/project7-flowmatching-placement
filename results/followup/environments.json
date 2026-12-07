@@ -1,0 +1,21 @@
+{
+  "local_cpu": {
+    "os": "Windows 10.0.26200",
+    "python": "3.11.9",
+    "torch": "2.5.1+cpu",
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "training_threads": 2,
+    "training_precision": "float32"
+  },
+  "colab_t4_host": {
+    "os": "Linux 6.6.159+, glibc 2.39",
+    "python": "3.13.16",
+    "torch": "2.14.1+cu130",
+    "numpy": "2.4.6",
+    "scipy": "1.16.3",
+    "gpu": "Tesla T4",
+    "training_threads": 2,
+    "training_precision": {"cuda": "float16 autocast with gradient scaling", "cpu": "float32"}
+  }
+}

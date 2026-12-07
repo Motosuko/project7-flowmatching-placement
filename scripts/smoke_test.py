@@ -10,6 +10,7 @@ from src.bookshelf.cluster import cluster_design
 from src.bookshelf.parser import read_bookshelf, write_pl
 from src.data.gen_synth import generate
 from src.eval.legalize import legalize
+from src.eval.row_geometry import validate_rows
 from src.models.flow_matching import PlacementFlow, flow_loss, initial_positions, sample
 from src.uncluster.expand import expand
 
@@ -50,6 +51,10 @@ def main():
         centers = sample(model, coarse, generator, steps=2)
         proposed = expand(design, mapping, centers.numpy())
         legal = legalize(design, proposed)
+        assert not validate_rows(design, legal)
+        off_site = legal.copy()
+        off_site[0, 0] += 0.25
+        assert validate_rows(design, off_site)
         output = root / "solution.pl"
         write_pl(design, legal, output)
         assert b"f\t8.00 0 : N /FIXED\r\n" in output.read_bytes()

@@ -11,6 +11,16 @@ def run_perl(tool, report, filename, *inputs):
     return result
 
 
+def measure_hpwl(design, placement, tools, report):
+    inp = {key: value.resolve() for key, value in design.files.items()}
+    measured = run_perl(tools / "hpwl.pl", report, "hpwl.log", inp["nodes"],
+                        inp["pl"], placement.resolve(), inp["nets"])
+    match = re.search(r"Total HPWL:\s+([\d.eE+\-]+)", measured.stdout)
+    if measured.returncode or not match:
+        raise RuntimeError(f"Could not read official HPWL. See {report / 'hpwl.log'}")
+    return float(match[1])
+
+
 def evaluate(design, placement, tools, report, density=None, window_rows=100):
     report.mkdir(parents=True, exist_ok=True)
     errors = report / "legality.error"
@@ -25,11 +35,7 @@ def evaluate(design, placement, tools, report, density=None, window_rows=100):
     metrics = {"legal": legal, "hpwl": None, "density_overflow": None, "density_status": "not-run"}
     if not legal:
         return metrics
-    measured = run_perl(tools / "hpwl.pl", report, "hpwl.log", inp["nodes"], inp["pl"], placed, inp["nets"])
-    match = re.search(r"Total HPWL:\s+([\d.eE+\-]+)", measured.stdout)
-    if measured.returncode or not match:
-        raise RuntimeError(f"Could not read official HPWL. See {report / 'hpwl.log'}")
-    metrics["hpwl"] = float(match[1])
+    metrics["hpwl"] = measure_hpwl(design, placement, tools, report)
     if density is not None:
         measured = run_perl(tools / "check_density_target.pl", report, "density.log",
                             inp["nodes"], placed, inp["scl"], density)

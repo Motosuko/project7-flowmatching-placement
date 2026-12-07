@@ -1,0 +1,15 @@
+seed,method,steps,seconds,device,accelerator,torch_version,environment
+7,medium_hybrid,300,7.3836,cpu,CPU,2.14.1+cu130,colab_t4_host
+17,medium_hybrid,1200,18.2481,cuda,Tesla T4,2.14.1+cu130,colab_t4_host
+17,small_pure,1200,17.9615,cuda,Tesla T4,2.14.1+cu130,colab_t4_host
+27,medium_hybrid,1200,17.9621,cuda,Tesla T4,2.14.1+cu130,colab_t4_host
+27,small_pure,1200,17.4442,cuda,Tesla T4,2.14.1+cu130,colab_t4_host
+7,medium_hybrid,1200,17.5346,cuda,Tesla T4,2.14.1+cu130,colab_t4_host
+7,small_pure,1200,25.1641,cuda,Tesla T4,2.14.1+cu130,colab_t4_host
+7,medium_hybrid,300,6.8138,cuda,Tesla T4,2.14.1+cu130,colab_t4_host
+17,medium_hybrid,1200,11.7636,cpu,CPU,2.5.1+cpu,local_cpu
+17,small_pure,1200,8.5584,cpu,CPU,2.5.1+cpu,local_cpu
+27,medium_hybrid,1200,11.901,cpu,CPU,2.5.1+cpu,local_cpu
+27,small_pure,1200,8.4781,cpu,CPU,2.5.1+cpu,local_cpu
+7,medium_hybrid,1200,12.2244,cpu,CPU,2.5.1+cpu,local_cpu
+7,small_pure,1200,10.62,cpu,CPU,2.5.1+cpu,local_cpu
