@@ -1,0 +1,5 @@
+method,official_pairs,raw_hpwl_wins,raw_geomean_pct,density_pairs,adjusted_geomean_pct
+small_pure,8,8,-26.919607962862674,8,-16.67105942270686
+small_hybrid,8,8,-25.51270462632489,8,-18.109190095945536
+small_gat_only,8,8,-18.378532225415046,8,-12.978082137715397
+medium_hybrid,8,8,-28.24550651916421,8,-18.999751908386934

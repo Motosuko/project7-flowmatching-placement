@@ -1,0 +1,5 @@
+# Reuse the Colab runtime's PyTorch. Satisfied packages are kept in place.
+torch>=2.5,<3
+numpy>=1.26
+scipy>=1.11
+matplotlib>=3.8

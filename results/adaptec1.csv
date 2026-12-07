@@ -1,0 +1,6 @@
+environment,benchmark,method,architecture,dataset,backend,seed,legal,hpwl,change_vs_random_pct
+Colab CPU,adaptec1,random,,,cpu-lg,7,true,1752080436,0.00
+Colab CPU,adaptec1,fm,global,pure,cpu-lg,7,true,1736821484,-0.87
+Local CPU,adaptec1,random,,,cpu-lg,7,true,1752080436,0.00
+Local CPU,adaptec1,fm,global,pure,cpu-lg,7,true,1736826382,-0.87
+Local CPU,adaptec1,fm,local,pure,cpu-lg,7,true,1703179447,-2.79

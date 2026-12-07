@@ -1,0 +1,20 @@
+# Project 7 实验结果
+
+在 Colab CPU 上完成四组各 300 步训练。八个 ISPD 2005 电路各有一个随机基线和四个模型布局，40 个布局均通过原版 ISPD Perl 合法性检查，并取得官方 HPWL 和目标密度 0.60 的评测结果。全部使用同一 CPU 行合法化协议，未使用分析式全局布局。 [官方评测规则](https://www.ispd.cc/contests/06/contest.html)
+
+| 模型 | 原始 HPWL 优于随机基线的电路数 | 原始 HPWL 变化 | 密度调整后 HPWL 变化 |
+| --- | ---: | ---: | ---: |
+| Small / Pure | 8 / 8 | −26.92% | −16.67% |
+| Small / Hybrid | 8 / 8 | −25.51% | −18.11% |
+| GAT-only / Hybrid | 8 / 8 | −18.38% | −12.98% |
+| Medium / Hybrid | 8 / 8 | −28.25% | −19.00% |
+
+百分比是各电路相对随机基线的配对几何平均变化。密度调整使用官方公式 `HPWL × (1 + scaled overflow / 100)`。Medium / Hybrid 在两种指标上取得最大的平均降幅。Small / Pure 的原始 HPWL 优于 Small / Hybrid，加入密度惩罚后两者顺序反转。相同混合网训练下，移除全局注意力后两种指标的收益都减小。 [逐项官方数据](../results/official_ablation.csv) · [配对汇总](../results/ablation_summary.csv)
+
+实验为单随机种子。为并行处理最大电路，`bigblue3` 使用另一 Colab CPU 会话训练的同配置模型。两边记录到五位小数的训练损失一致，权重哈希不同，每个电路内部的五项比较均使用同一会话。合成参考诊断使用自建 PEKO 风格保留集，覆盖已知最优的短网场景和构造上界的混合网场景。 [合成参考诊断](../results/synthetic_reference.csv) · [网表分布统计](../results/netlist_shift.csv)
+
+## 数据与图
+
+- [Colab 结果副本](https://colab.research.google.com/drive/1lM6MOL4k6dVG0XV5aD0ndgbvo0CybiN5#scrollTo=vhnUdl1zEIyG) 已保存评分表、HPWL 热图、训练曲线、布局演化、密度图与合成参考图。
+- 本地可导出 [原始 HPWL 热图 PDF](../results/figures/official_hpwl.pdf)、[密度调整热图 PDF](../results/figures/density_adjusted_hpwl.pdf)、[训练曲线 PDF](../results/figures/training.pdf) 和 [合成参考 PDF](../results/figures/synthetic_reference.pdf)。
+- 原 Colab 运行时中的 `/content/Project7_Official_Complete.zip` 包含检查点、全部原版评测日志、表格及 PNG/PDF 图。原始 `.pl` 保留在对应运行时的实验 `placements/` 目录。 [运行时和结果路径](project7_run_handoff.md)

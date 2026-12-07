@@ -1,0 +1,11 @@
+method,test_set,reference,graphs,geometric_mean,median
+random,pure,known optimum,16,7.413809224168924,7.602664890073285
+small_pure,pure,known optimum,16,4.3469226715704155,4.404049146386994
+small_hybrid,pure,known optimum,16,4.86116265178279,4.993160913688355
+small_gat_only,pure,known optimum,16,5.748020041416053,6.043366928875779
+medium_hybrid,pure,known optimum,16,3.89857132493306,4.085480572597136
+random,hybrid,constructed upper bound,16,3.0523612625508205,3.0588953123143003
+small_pure,hybrid,constructed upper bound,16,1.965020997779288,1.9871639212206826
+small_hybrid,hybrid,constructed upper bound,16,2.153005642112755,2.174997115096125
+small_gat_only,hybrid,constructed upper bound,16,2.479775735644672,2.497995722319013
+medium_hybrid,hybrid,constructed upper bound,16,1.833047801902347,1.8485125435620486
