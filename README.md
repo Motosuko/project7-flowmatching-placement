@@ -15,7 +15,7 @@
 
 ![四组模型在八个 ISPD 2005 电路上的原始 HPWL 变化](results/figures/official_hpwl.png)
 
-[结果解读和实验限制](docs/project7_results.md) · [40 条官方评分](results/official_ablation.csv) · [配对汇总](results/ablation_summary.csv) · [训练指标](results/ablation_training.csv) · [PNG 与 PDF 图表](results/figures) · [Colab 实际运行输出](https://colab.research.google.com/drive/1lM6MOL4k6dVG0XV5aD0ndgbvo0CybiN5#scrollTo=vhnUdl1zEIyG)
+[结果解读和实验限制](docs/project7_results.md) · [40 条逐布局评分及基线对照](results/placement_scores.csv) · [官方原始评分](results/official_ablation.csv) · [配对汇总](results/ablation_summary.csv) · [训练指标](results/ablation_training.csv) · [PNG 与 PDF 图表](results/figures) · [Colab 实际运行输出](https://colab.research.google.com/drive/1lM6MOL4k6dVG0XV5aD0ndgbvo0CybiN5#scrollTo=vhnUdl1zEIyG)
 
 ## 本地 CPU 复现
 
