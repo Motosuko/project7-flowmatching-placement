@@ -1,0 +1,11 @@
+{
+  "seed": 7,
+  "clusters": 128,
+  "euler_steps": 12,
+  "train_steps": 300,
+  "train_graphs": 128,
+  "val_graphs": 16,
+  "density": 0.6,
+  "guidance": 0.0,
+  "figure_design": "adaptec1"
+}

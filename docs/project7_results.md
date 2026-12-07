@@ -18,4 +18,5 @@
 - [八电路逐布局整合表](../results/placement_scores.csv) 将两次 Colab 会话的 40 条官方评分统一为一张表，包含原始 HPWL、scaled overflow、密度调整后的 HPWL，以及相对同电路随机基线的两项百分比变化。百分比为负表示改善。早期 [adaptec1 验证](../results/adaptec1.csv) 使用不同配置，作为独立复现记录。
 - [Colab 结果副本](https://colab.research.google.com/drive/1lM6MOL4k6dVG0XV5aD0ndgbvo0CybiN5#scrollTo=vhnUdl1zEIyG) 已保存评分表、HPWL 热图、训练曲线、布局演化、密度图与合成参考图。
 - 本地可导出 [原始 HPWL 热图 PDF](../results/figures/official_hpwl.pdf)、[密度调整热图 PDF](../results/figures/density_adjusted_hpwl.pdf)、[训练曲线 PDF](../results/figures/training.pdf) 和 [合成参考 PDF](../results/figures/synthetic_reference.pdf)。
-- 原 Colab 运行时中的 `/content/Project7_Official_Complete.zip` 包含检查点、全部原版评测日志、表格及 PNG/PDF 图。原始 `.pl` 保留在对应运行时的实验 `placements/` 目录。 [运行时和结果路径](project7_run_handoff.md)
+- [adaptec1 布局演化](../results/figures/placement_evolution.png)和[合法化前后密度图](../results/figures/placement_density.png)取自原 Colab 完整 ZIP。密度图是绘图诊断，逐布局评分使用官方 Perl 密度评估。 [布局演化 PDF](../results/figures/placement_evolution.pdf) · [密度图 PDF](../results/figures/placement_density.pdf)
+- Colab 归档中的原版 `summary.csv` 及 40 个逐项 `metrics.json` 已与仓库评分交叉核对。原版总表附运行耗时、合法化坐标移动和评估窗口等字段。 [Colab 原始总表](../results/colab/summary.csv) · [完整归档索引](colab_archive.md)

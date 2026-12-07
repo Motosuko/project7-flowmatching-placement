@@ -2,6 +2,8 @@
 
 本轮已完成。已核实 40/40 合法布局、HPWL 和密度，完整 Colab 副本已保存。以下保留评测分批过程和运行路径，便于追溯。 [完整报告](project7_results.md) · [已保存的 Colab 副本](https://colab.research.google.com/drive/1lM6MOL4k6dVG0XV5aD0ndgbvo0CybiN5#scrollTo=vhnUdl1zEIyG)
 
+两台原运行时中的项目生成文件及四份 Colab Notebook 已另行导出。 [GitHub 归档索引](colab_archive.md)
+
 ## 已完成
 
 四组配置已各训练 300 步，种子为 7。两套 CPU 会话的打印损失一致，模型权重 SHA256 不同。每个电路内部的随机基线和四组模型使用同一会话、同一合法化与评测协议。汇总时保留会话来源。

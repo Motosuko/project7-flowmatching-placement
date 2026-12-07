@@ -1,0 +1,15 @@
+{
+  "primary": [
+    "adaptec1",
+    "adaptec2",
+    "adaptec3",
+    "adaptec4",
+    "bigblue1",
+    "bigblue2",
+    "bigblue4"
+  ],
+  "parallel": [
+    "bigblue3"
+  ],
+  "note": "Separate CPU sessions trained the same protocol and seed. Logged losses agree to five decimals; checkpoint SHA256 values differ. All methods on each circuit share the same session."
+}

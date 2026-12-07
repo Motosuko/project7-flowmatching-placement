@@ -17,6 +17,8 @@
 
 [结果解读和实验限制](docs/project7_results.md) · [40 条逐布局评分及基线对照](results/placement_scores.csv) · [官方原始评分](results/official_ablation.csv) · [配对汇总](results/ablation_summary.csv) · [训练指标](results/ablation_training.csv) · [PNG 与 PDF 图表](results/figures) · [Colab 实际运行输出](https://colab.research.google.com/drive/1lM6MOL4k6dVG0XV5aD0ndgbvo0CybiN5#scrollTo=vhnUdl1zEIyG)
 
+[Colab 归档索引](docs/colab_archive.md)列出原始 Perl 评测日志、四组检查点、40 个 `.pl` 布局及两次运行的源码和输出。 [Colab 导出 Notebook](notebooks/colab_runs) · [GitHub Release](https://github.com/Motosuko/project7-flowmatching-placement/releases/tag/project7-colab-archive)
+
 ## 本地 CPU 复现
 
 使用 Python 3.10+ 和 Perl。在 Windows 上，可将 Git for Windows 自带的 Perl 加入 PATH。运行以下命令会先做烟雾测试，再准备八个电路并执行完整实验。
