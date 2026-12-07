@@ -1,5 +1,7 @@
 # Project 7 · Flow Matching 标准单元布局
 
+**English technical report** · [Read online](docs/placement_report.md) · [Download PDF](output/pdf/placement_report.pdf)
+
 本项目在 Colab CPU 上复现了一条低算力的标准单元布局流程。模型在合成网表上学习条件流，将随机坐标积分为簇级布局，再展开到单元并执行 CPU 行合法化。在八个 ISPD 2005 电路上，用同一合法化流程对比四组模型与随机基线。 [课程原题](docs/project_brief.md) · [方法论](docs/methodology.md)
 
 ## 实验结果
