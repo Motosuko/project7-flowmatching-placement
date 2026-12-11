@@ -7,6 +7,20 @@ from torch import nn
 from torch.nn import functional as F
 
 
+def graph_attention(projection, graph, count, heads):
+    qkv = projection.reshape(count, 3, heads, -1)
+    if "padded_index" not in graph:
+        q, k, v = qkv.permute(1, 2, 0, 3).unsqueeze(1).unbind()
+        context = F.scaled_dot_product_attention(q, k, v).squeeze(0).transpose(0, 1)
+        return context.reshape(count, -1)
+    valid = graph["valid_nodes"]
+    index = graph["padded_index"]
+    padded = qkv.new_zeros((valid.numel(), *qkv.shape[1:])).index_copy(0, index, qkv)
+    q, k, v = padded.reshape(*valid.shape, *qkv.shape[1:]).permute(2, 0, 3, 1, 4).unbind()
+    context = F.scaled_dot_product_attention(q, k, v, attn_mask=valid[:, None, None, :])
+    return context.transpose(1, 2).reshape(valid.numel(), -1)[index]
+
+
 class HypergraphAttention(nn.Module):
     """Attend over the incident nets of each cell or coarse cluster."""
 
@@ -42,10 +56,7 @@ class HypergraphAttention(nn.Module):
         messages.index_add_(0, owners, per_pin * (probabilities / scales[owners].clamp_min(1e-6))[:, :, None])
         hidden = hidden + F.silu(self.local_out(messages.reshape(count, width)))
         if self.qkv is not None:
-            qkv = self.qkv(hidden).reshape(count, 3, self.heads, width // self.heads)
-            q, k, v = qkv.permute(1, 2, 0, 3).unsqueeze(1).unbind()
-            context = F.scaled_dot_product_attention(q, k, v).squeeze(0).transpose(0, 1)
-            hidden = hidden + self.global_out(context.reshape(count, width))
+            hidden = hidden + self.global_out(graph_attention(self.qkv(hidden), graph, count, self.heads))
         return hidden
 
 
@@ -70,8 +81,10 @@ class PlacementFlow(nn.Module):
         phase = xy[:, :, None] * self.frequencies[:2]
         spatial = torch.cat((phase.sin().flatten(1), phase.cos().flatten(1)), dim=-1)
         encoded = self.node_in(torch.cat((graph["node_feat"], xy, spatial), dim=-1))
-        angles = time * self.frequencies
-        scale, shift = self.time_in(torch.cat((angles.sin(), angles.cos()))).chunk(2)
+        angles = time[..., None] * self.frequencies
+        scale, shift = self.time_in(torch.cat((angles.sin(), angles.cos()), dim=-1)).chunk(2, dim=-1)
+        if "node_graph" in graph:
+            scale, shift = scale[graph["node_graph"]], shift[graph["node_graph"]]
         encoded = encoded * (1 + scale) + shift
         if self.blocks:
             for block in self.blocks:
@@ -94,10 +107,7 @@ class PlacementFlow(nn.Module):
         if not self.use_attention:
             return self.velocity(hidden)
 
-        count, width = hidden.shape
-        qkv = self.qkv(self.norm(hidden)).reshape(count, 3, self.heads, width // self.heads)
-        q, k, v = qkv.permute(1, 2, 0, 3).unsqueeze(1).unbind()
-        global_context = F.scaled_dot_product_attention(q, k, v).squeeze(0).transpose(0, 1).reshape(count, width)
+        global_context = graph_attention(self.qkv(self.norm(hidden)), graph, len(hidden), self.heads)
         return self.velocity(hidden + self.attn_out(global_context))
 
 

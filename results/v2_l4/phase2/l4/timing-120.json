@@ -1,0 +1,23 @@
+{
+  "device": "cuda",
+  "accelerator": "NVIDIA L4",
+  "torch_version": "2.14.1+cu130",
+  "native_bf16": true,
+  "projection_types": [
+    "torch.bfloat16"
+  ],
+  "batch_size": 16,
+  "measured_steps": 120,
+  "measured_graphs": 1920,
+  "train_seconds": 1.6153180899999597,
+  "graphs_per_second": 1188.6203787887052,
+  "peak_allocated_bytes": 250456064,
+  "peak_reserved_bytes": 406847488,
+  "history": [
+    {
+      "step": 140,
+      "train_loss": 0.39823293685913086,
+      "validation_loss": 0.7150336503982544
+    }
+  ]
+}

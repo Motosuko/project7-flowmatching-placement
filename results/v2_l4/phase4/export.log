@@ -1,0 +1,19 @@
+Phase 4 design peko_ms/newblue7 2641754 objects setup=46.28s
+Phase 4 result peko_ms/newblue7 seed=7 random LG+DP=legal HPWL=50091044608.0
+Phase 4 result peko_ms/newblue7 seed=7 peko LG+DP=legal HPWL=54750679552.0
+Phase 4 result peko_ms/newblue7 seed=7 peku LG+DP=legal HPWL=49332420736.0
+Phase 4 result peko_ms/newblue7 seed=7 hybrid LG+DP=legal HPWL=48926106976.0
+Phase 4 result peko_ms/newblue7 seed=19 random LG+DP=legal HPWL=49343421376.0
+Phase 4 result peko_ms/newblue7 seed=19 peko LG+DP=legal HPWL=56843965184.0
+Phase 4 result peko_ms/newblue7 seed=19 peku LG+DP=legal HPWL=49561077248.0
+Phase 4 result peko_ms/newblue7 seed=19 hybrid LG+DP=legal HPWL=46809559360.0
+Phase 4 result peko_ms/newblue7 seed=42 random LG+DP=legal HPWL=50193168736.0
+Phase 4 result peko_ms/newblue7 seed=42 peko LG+DP=legal HPWL=50633327776.0
+Phase 4 result peko_ms/newblue7 seed=42 peku LG+DP=legal HPWL=50383517696.0
+Phase 4 result peko_ms/newblue7 seed=42 hybrid LG+DP=legal HPWL=47021015776.0
+Restored records 582 new records 6 total 588
+PHASE4 REPORT READY
+SHA256 phase4-metrics.zip 0766ccc1fcfc35f4a5395c0ce4df17cead5f595b5e8344b8a3c9eca39affba8f
+SHA256 phase4-checkpoints.zip dd2efca4805c1b4662f33f23975e2dbf8eb777d50148fc4971a6c58f003a8f21
+Phase 4 final counts {'designs': 48, 'main_attempts': 1152, 'main_legal': 1152, 'perl_audits': 28, 'perl_matches': 28, 'gp_calls': 0}
+PHASE4 EXPORT READY

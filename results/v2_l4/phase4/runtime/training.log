@@ -1,0 +1,67 @@
+Phase 4 corpus ready peko: 2000/200, 0.000 added-net fraction
+Phase 4 training peko seed=7 steps=3000
+step=500 train=0.22036 validation=0.58819
+step=1000 train=0.17060 validation=0.45102
+step=1500 train=0.15939 validation=0.34931
+step=2000 train=0.16610 validation=0.28154
+step=2500 train=0.17436 validation=0.24343
+step=3000 train=0.15117 validation=0.22489
+Phase 4 training peko seed=19 steps=3000
+step=500 train=0.17412 validation=0.57376
+step=1000 train=0.21827 validation=0.43422
+Phase 4 corpus ready peku: 2000/200, 0.300 added-net fraction
+step=1500 train=0.17026 validation=0.32470
+step=2000 train=0.18262 validation=0.26103
+step=2500 train=0.14673 validation=0.23193
+step=3000 train=0.15921 validation=0.22034
+Phase 4 training peko seed=42 steps=3000
+step=500 train=0.22082 validation=0.57229
+step=1000 train=0.17521 validation=0.43499
+step=1500 train=0.18843 validation=0.32571
+step=2000 train=0.20086 validation=0.26437
+step=2500 train=0.15918 validation=0.23544
+step=3000 train=0.19750 validation=0.22335
+Phase 4 training peku seed=7 steps=3000
+step=500 train=0.29173 validation=0.59918
+step=1000 train=0.23725 validation=0.46602
+step=1500 train=0.23306 validation=0.37597
+step=2000 train=0.23138 validation=0.33057
+step=2500 train=0.23701 validation=0.30443
+step=3000 train=0.21040 validation=0.29045
+Phase 4 training peku seed=19 steps=3000
+step=500 train=0.26928 validation=0.58658
+step=1000 train=0.27972 validation=0.45012
+step=1500 train=0.23811 validation=0.36449
+step=2000 train=0.23947 validation=0.32411
+step=2500 train=0.21163 validation=0.30090
+step=3000 train=0.21571 validation=0.28871
+Phase 4 training peku seed=42 steps=3000
+step=500 train=0.29086 validation=0.58276
+step=1000 train=0.25460 validation=0.44645
+step=1500 train=0.26245 validation=0.36449
+step=2000 train=0.24897 validation=0.32846
+step=2500 train=0.21617 validation=0.30573
+step=3000 train=0.24191 validation=0.29233
+Phase 4 corpus ready hybrid: 4000/400, 0.598 added-net fraction
+Phase 4 training hybrid seed=7 steps=3000
+step=500 train=0.28705 validation=0.64003
+step=1000 train=0.27222 validation=0.47329
+step=1500 train=0.22786 validation=0.33863
+step=2000 train=0.22378 validation=0.28794
+step=2500 train=0.22723 validation=0.26721
+step=3000 train=0.22150 validation=0.25573
+Phase 4 training hybrid seed=19 steps=3000
+step=500 train=0.27201 validation=0.61381
+step=1000 train=0.26346 validation=0.46157
+step=1500 train=0.22775 validation=0.34366
+step=2000 train=0.23768 validation=0.29033
+step=2500 train=0.21318 validation=0.26631
+step=3000 train=0.22776 validation=0.25328
+Phase 4 training hybrid seed=42 steps=3000
+step=500 train=0.29370 validation=0.61589
+step=1000 train=0.23715 validation=0.46005
+step=1500 train=0.22393 validation=0.33807
+step=2000 train=0.25195 validation=0.28612
+step=2500 train=0.20975 validation=0.26451
+step=3000 train=0.24515 validation=0.25315
+PHASE4 TRAINING COMPLETE

@@ -1,0 +1,28 @@
+{
+  "device": "cpu",
+  "accelerator": "CPU",
+  "torch_version": "2.5.1+cpu",
+  "native_bf16": false,
+  "projection_types": [
+    "torch.float32"
+  ],
+  "batch_size": 16,
+  "measured_steps": 10,
+  "measured_graphs": 160,
+  "train_seconds": 2.474195200000395,
+  "graphs_per_second": 64.66749268609625,
+  "peak_allocated_bytes": null,
+  "peak_reserved_bytes": null,
+  "history": [
+    {
+      "step": 6,
+      "train_loss": 0.6965066194534302,
+      "validation_loss": 0.7549301385879517
+    },
+    {
+      "step": 12,
+      "train_loss": 0.6786998510360718,
+      "validation_loss": 0.754484236240387
+    }
+  ]
+}

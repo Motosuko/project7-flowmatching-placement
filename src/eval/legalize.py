@@ -62,7 +62,8 @@ def common_slots(first, second):
     return intersections
 
 
-def legalize(design, candidate):
+def fixed_subrows(design):
+    """Remove immutable obstacles from the site-aligned row segments."""
     row_y, inverse = np.unique(design.rows[:, 0], return_inverse=True)
     row_height = design.row_height
     if not np.all(design.rows[:, 1] == row_height):
@@ -85,6 +86,15 @@ def legalize(design, candidate):
         for row in range(start, stop):
             slots[row] = subtract(slots[row], x, x + width)
 
+    return row_y, slots
+
+
+def reserve_macros(design, candidate):
+    """Reserve fixed and movable multi-row rectangles and return open subrows."""
+    row_y, slots = fixed_subrows(design)
+    row_height = design.row_height
+    size, fixed = design.size, design.is_fixed
+    output = design.xy_ll.copy()
     tall = np.flatnonzero(~fixed & (size[:, 1] > row_height))
     for cell in tall[np.argsort(-size[tall].prod(axis=1), kind="stable")]:
         proposed_x, proposed_y = candidate[cell]
@@ -109,6 +119,13 @@ def legalize(design, candidate):
         else:
             raise RuntimeError(f"No legal assignment for movable macro {cell}")
 
+    return row_y, slots, output
+
+
+def legalize(design, candidate):
+    row_y, slots, output = reserve_macros(design, candidate)
+    row_height = design.row_height
+    size, fixed = design.size, design.is_fixed
     standard = np.flatnonzero(~fixed & (size[:, 1] <= row_height))
     if np.any(size[standard, 1] != row_height):
         raise ValueError("A standard cell must have the Bookshelf row height")

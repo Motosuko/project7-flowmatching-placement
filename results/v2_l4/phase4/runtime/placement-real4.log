@@ -1,0 +1,66 @@
+Phase 4 design ispd/bigblue1 278164 objects setup=8.39s
+Phase 4 result ispd/bigblue1 seed=7 random LG+DP=legal HPWL=741639146.0
+Phase 4 result ispd/bigblue1 seed=7 peko LG+DP=legal HPWL=623062367.0
+Phase 4 result ispd/bigblue1 seed=7 peku LG+DP=legal HPWL=483797830.0
+Phase 4 result ispd/bigblue1 seed=7 hybrid LG+DP=legal HPWL=415724309.0
+Phase 4 result ispd/bigblue1 seed=19 random LG+DP=legal HPWL=725799881.0
+Phase 4 result ispd/bigblue1 seed=19 peko LG+DP=legal HPWL=645103063.0
+Phase 4 result ispd/bigblue1 seed=19 peku LG+DP=legal HPWL=489255326.0
+Phase 4 result ispd/bigblue1 seed=19 hybrid LG+DP=legal HPWL=479617544.0
+Phase 4 result ispd/bigblue1 seed=42 random LG+DP=legal HPWL=743138687.0
+Phase 4 result ispd/bigblue1 seed=42 peko LG+DP=legal HPWL=561649082.0
+Phase 4 result ispd/bigblue1 seed=42 peku LG+DP=legal HPWL=486523204.0
+Phase 4 result ispd/bigblue1 seed=42 hybrid LG+DP=legal HPWL=569442112.0
+Phase 4 design peko_ms/adaptec5 872276 objects setup=17.58s
+Phase 4 result peko_ms/adaptec5 seed=7 random LG+DP=legal HPWL=9273837344.0
+Phase 4 result peko_ms/adaptec5 seed=7 peko LG+DP=legal HPWL=13929816672.0
+Phase 4 result peko_ms/adaptec5 seed=7 peku LG+DP=legal HPWL=8870436992.0
+Phase 4 result peko_ms/adaptec5 seed=7 hybrid LG+DP=legal HPWL=7743130112.0
+Phase 4 result peko_ms/adaptec5 seed=19 random LG+DP=legal HPWL=9057168992.0
+Phase 4 result peko_ms/adaptec5 seed=19 peko LG+DP=legal HPWL=13780899104.0
+Phase 4 result peko_ms/adaptec5 seed=19 peku LG+DP=legal HPWL=8817850784.0
+Phase 4 result peko_ms/adaptec5 seed=19 hybrid LG+DP=legal HPWL=7659375968.0
+Phase 4 result peko_ms/adaptec5 seed=42 random LG+DP=legal HPWL=8073776320.0
+Phase 4 result peko_ms/adaptec5 seed=42 peko LG+DP=legal HPWL=12780818624.0
+Phase 4 result peko_ms/adaptec5 seed=42 peku LG+DP=legal HPWL=7867679904.0
+Phase 4 result peko_ms/adaptec5 seed=42 hybrid LG+DP=legal HPWL=7438538592.0
+Phase 4 design peko_ms/newblue1 385625 objects setup=5.55s
+Phase 4 result peko_ms/newblue1 seed=7 random LG+DP=legal HPWL=1212447034.0
+Phase 4 result peko_ms/newblue1 seed=7 peko LG+DP=legal HPWL=1917497214.0
+Phase 4 result peko_ms/newblue1 seed=7 peku LG+DP=legal HPWL=1568286250.0
+Phase 4 result peko_ms/newblue1 seed=7 hybrid LG+DP=legal HPWL=1203423912.0
+Phase 4 result peko_ms/newblue1 seed=19 random LG+DP=legal HPWL=2123025726.0
+Phase 4 result peko_ms/newblue1 seed=19 peko LG+DP=legal HPWL=2063805250.0
+Phase 4 result peko_ms/newblue1 seed=19 peku LG+DP=legal HPWL=2065015088.0
+Phase 4 result peko_ms/newblue1 seed=19 hybrid LG+DP=legal HPWL=1301578462.0
+Phase 4 result peko_ms/newblue1 seed=42 random LG+DP=legal HPWL=1975741738.0
+Phase 4 result peko_ms/newblue1 seed=42 peko LG+DP=legal HPWL=1882482442.0
+Phase 4 result peko_ms/newblue1 seed=42 peku LG+DP=legal HPWL=1904624140.0
+Phase 4 result peko_ms/newblue1 seed=42 hybrid LG+DP=legal HPWL=1407325110.0
+Phase 4 design peko_ms/newblue2 461252 objects setup=12.61s
+Phase 4 result peko_ms/newblue2 seed=7 random LG+DP=legal HPWL=2798505536.0
+Phase 4 result peko_ms/newblue2 seed=7 peko LG+DP=legal HPWL=2730710368.0
+Phase 4 result peko_ms/newblue2 seed=7 peku LG+DP=legal HPWL=2481190848.0
+Phase 4 result peko_ms/newblue2 seed=7 hybrid LG+DP=legal HPWL=2638245184.0
+Phase 4 result peko_ms/newblue2 seed=19 random LG+DP=legal HPWL=2743032768.0
+Phase 4 result peko_ms/newblue2 seed=19 peko LG+DP=legal HPWL=2887906080.0
+Phase 4 result peko_ms/newblue2 seed=19 peku LG+DP=legal HPWL=2523980512.0
+Phase 4 result peko_ms/newblue2 seed=19 hybrid LG+DP=legal HPWL=2421678624.0
+Phase 4 result peko_ms/newblue2 seed=42 random LG+DP=legal HPWL=2671896032.0
+Phase 4 result peko_ms/newblue2 seed=42 peko LG+DP=legal HPWL=2889615264.0
+Phase 4 result peko_ms/newblue2 seed=42 peku LG+DP=legal HPWL=2749371648.0
+Phase 4 result peko_ms/newblue2 seed=42 hybrid LG+DP=legal HPWL=2580946880.0
+Phase 4 design peko_ms/newblue3 511413 objects setup=7.96s
+Phase 4 result peko_ms/newblue3 seed=7 random LG+DP=legal HPWL=4244288576.0
+Phase 4 result peko_ms/newblue3 seed=7 peko LG+DP=legal HPWL=4057289632.0
+Phase 4 result peko_ms/newblue3 seed=7 peku LG+DP=legal HPWL=3793833632.0
+Phase 4 result peko_ms/newblue3 seed=7 hybrid LG+DP=legal HPWL=4005613600.0
+Phase 4 result peko_ms/newblue3 seed=19 random LG+DP=legal HPWL=4309105952.0
+Phase 4 result peko_ms/newblue3 seed=19 peko LG+DP=legal HPWL=4174497920.0
+Phase 4 result peko_ms/newblue3 seed=19 peku LG+DP=legal HPWL=3607191648.0
+Phase 4 result peko_ms/newblue3 seed=19 hybrid LG+DP=legal HPWL=3836245024.0
+Phase 4 result peko_ms/newblue3 seed=42 random LG+DP=legal HPWL=4336443264.0
+Phase 4 result peko_ms/newblue3 seed=42 peko LG+DP=legal HPWL=4146868512.0
+Phase 4 result peko_ms/newblue3 seed=42 peku LG+DP=legal HPWL=3805121248.0
+Phase 4 result peko_ms/newblue3 seed=42 hybrid LG+DP=legal HPWL=3803451136.0
+PHASE4 PLACEMENT COMPLETE

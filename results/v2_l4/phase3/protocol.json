@@ -1,0 +1,17 @@
+{
+  "seed": 7,
+  "num_groups": 512,
+  "samples": 4,
+  "steps": 24,
+  "integrator": "euler",
+  "guidance": 0.08,
+  "density_weight": 5.0,
+  "dp_density_weight": 0.15,
+  "dp_passes": 2,
+  "density": 0.6,
+  "checkpoint_sha256": "db804f756bc71a42fc1c6c1d1605ea289b509479965e31ecb2f802c122b85404",
+  "accelerator": "NVIDIA L4",
+  "threads": 2,
+  "expand_iterations": 3,
+  "gp_calls": 0
+}

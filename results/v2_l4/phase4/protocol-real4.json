@@ -1,0 +1,84 @@
+{
+  "gp_calls": 0,
+  "seeds": [
+    7,
+    19,
+    42
+  ],
+  "corpora": {
+    "peko-7": {
+      "step": 3000,
+      "budget": 3000,
+      "sha256": "08de14bbbc549aa93595e31b4f0d5d204748f5a462bc041883057ba583dd4ddf"
+    },
+    "peko-19": {
+      "step": 3000,
+      "budget": 3000,
+      "sha256": "241414a1889d01bd6d77d987618c881d9c1fb15498a812e88f35451cb39cb3c3"
+    },
+    "peko-42": {
+      "step": 3000,
+      "budget": 3000,
+      "sha256": "c97675cf4877c6b75ed426e0214222a1bde92979ac57b91b58d4c7612f09248f"
+    },
+    "peku-7": {
+      "step": 3000,
+      "budget": 3000,
+      "sha256": "11ec04f6c448939b9c090c3d784b79a1517dffe14337a066eca13d6a5bfe853d"
+    },
+    "peku-19": {
+      "step": 3000,
+      "budget": 3000,
+      "sha256": "6df63b12fcaa3a2fbcb9b57e4635b871b812bce93c0074628a651b4833cf3a92"
+    },
+    "peku-42": {
+      "step": 3000,
+      "budget": 3000,
+      "sha256": "4549ed69e46ffdcda961aca7f0d428fa4f0845231b69d6650264f1a933067244"
+    },
+    "hybrid-7": {
+      "step": 3000,
+      "budget": 3000,
+      "sha256": "026a8858b4f77fa20cbc998eaad20ec984c7137eb4b082c2551ee1b8d2109196"
+    },
+    "hybrid-19": {
+      "step": 3000,
+      "budget": 3000,
+      "sha256": "d56af92541c5f39c0567d87ba042edf5a3642b8a6e4d1a1ce8e9f3f8e93fd9bb"
+    },
+    "hybrid-42": {
+      "step": 3000,
+      "budget": 3000,
+      "sha256": "a345469124a442f6dff2fe9b0b09dd26b880c0addecfb9123d05fbe08b167428"
+    },
+    "phase3": {
+      "step": 140,
+      "sha256": "db804f756bc71a42fc1c6c1d1605ea289b509479965e31ecb2f802c122b85404"
+    }
+  },
+  "holdout_seed": 410730,
+  "holdout_bases": 8,
+  "coarse_groups": 512,
+  "threads": 2,
+  "samples": 4,
+  "sampler_steps": 24,
+  "guidance": 0.08,
+  "expansion_passes": 3,
+  "dp_passes": 2,
+  "accelerator": "NVIDIA L4",
+  "scope": {
+    "tiers": [
+      "ispd",
+      "peko_ms"
+    ],
+    "ispd": [
+      "bigblue1"
+    ],
+    "peko_ms": [
+      "adaptec5",
+      "newblue1",
+      "newblue2",
+      "newblue3"
+    ]
+  }
+}

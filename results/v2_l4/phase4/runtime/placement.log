@@ -1,0 +1,8 @@
+  File "/content/project7-phase4/placement_phase4_driver.py", line 21
+    real3=pool.submit(place,'real3',('ispd','peko_ms'),('adaptec3','bigblue2'),('newblue4','newblue6')
+                                                                               ^^^^^^^^^^^^^^^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+SHARD COMPLETE synthetic
+SHARD COMPLETE real3
+SHARD COMPLETE real4
+SHARD COMPLETE real2

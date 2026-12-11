@@ -1,0 +1,48 @@
+{
+  "device": "cuda",
+  "accelerator": "NVIDIA L4",
+  "torch_version": "2.14.1+cu130",
+  "native_bf16": true,
+  "projection_types": [
+    "torch.bfloat16"
+  ],
+  "batch_size": 16,
+  "measured_steps": 2995,
+  "measured_graphs": 47920,
+  "train_seconds": 41.83235052700002,
+  "graphs_per_second": 1145.524920218643,
+  "peak_allocated_bytes": 369133568,
+  "peak_reserved_bytes": 1285554176,
+  "history": [
+    {
+      "step": 500,
+      "train_loss": 0.29370009899139404,
+      "validation_loss": 0.6158857607841491
+    },
+    {
+      "step": 1000,
+      "train_loss": 0.23715157806873322,
+      "validation_loss": 0.46004857659339904
+    },
+    {
+      "step": 1500,
+      "train_loss": 0.22392791509628296,
+      "validation_loss": 0.3380695295333862
+    },
+    {
+      "step": 2000,
+      "train_loss": 0.25195056200027466,
+      "validation_loss": 0.2861188852787018
+    },
+    {
+      "step": 2500,
+      "train_loss": 0.20974668860435486,
+      "validation_loss": 0.26451186418533323
+    },
+    {
+      "step": 3000,
+      "train_loss": 0.24515400826931,
+      "validation_loss": 0.2531502878665924
+    }
+  ]
+}
